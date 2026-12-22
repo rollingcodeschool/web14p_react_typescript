@@ -12,4 +12,4 @@ export const getFastFood = async (): Promise<FastFood[] | void> => {
   }
 };
 
-// export{getFastFood}
+//export{getFastFood  }
